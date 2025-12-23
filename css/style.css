@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.menu img {
+    width: 150px;
+    height: 100px;
+}
+
+.main-cards-one img{
+    width: 200px;
+    height: 200px;
+}
+
+.main-cards-two img{
+    width: 400px;
+    height: 400px;
+}
+
+.footer-redes img{
+    width: 50px;
+    height: 50px;
+}
